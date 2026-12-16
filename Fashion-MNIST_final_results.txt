@@ -1,0 +1,7 @@
+Final Comparison Results
+========================
+Dataset: Fashion-MNIST
+Original Accuracy : 0.9093
+Enhanced Accuracy: 0.8997
+
+Conclusion: Original images performed better than enhanced images.

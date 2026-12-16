@@ -1,0 +1,7 @@
+Final Comparison Results
+========================
+Dataset: MNIST
+Original Accuracy : 0.9925
+Enhanced Accuracy: 0.9918
+
+Conclusion: Original images performed better than enhanced images.
